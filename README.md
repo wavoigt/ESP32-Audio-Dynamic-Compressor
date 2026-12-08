@@ -91,7 +91,8 @@ Optionaler ADC: PCM1802 Stereo-A/D-Wandler
 
 Die Software ist für die Arduino IDE gedacht.<br>
 - Compressor6.ino<br>
-- Audio Library https://github.com/pschatzmann/arduino-audio-tools (thx to pschatzmann for his great audio processing library)<br>
+- Audio Library https://github.com/pschatzmann/arduino-audio-tools Release 1.1.0 of March 2025, you find it under "Releases" Tab
+  (not tested with newer Releases! thx to pschatzmann for his great audio processing library)<br>
 - TinyHttp Library https://github.com/pschatzmann/TinyHttp<br>
 - Arduino IRremote https://github.com/Arduino-IRremote/Arduino-IRremote<br>
 
