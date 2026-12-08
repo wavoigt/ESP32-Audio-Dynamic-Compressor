@@ -1,4 +1,5 @@
 /*
+ * Release 1.1.0
  * @brief Abstract Base class for Sound Effects
  * @ingroup effects
  * @author Phil Schatzmann
