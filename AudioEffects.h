@@ -1,3 +1,5 @@
+//  Release 1.1.0
+
 #pragma once
 #include "AudioTools/CoreAudio/AudioBasic/Collections.h"
 #include "AudioTools/CoreAudio/AudioStreams.h"
